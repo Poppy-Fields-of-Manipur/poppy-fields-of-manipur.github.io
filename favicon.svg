@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 180 180" role="img" aria-label="Poppy Fields of Manipur">
+<defs><linearGradient id="lagoon" x2="0.35" y2="1"><stop stop-color="#54eac4"/><stop offset=".48" stop-color="#12c6eb"/><stop offset="1" stop-color="#547aff"/></linearGradient><linearGradient id="bloom" x2=".4" y2="1"><stop stop-color="#ff674d"/><stop offset="1" stop-color="#ff1977"/></linearGradient><clipPath id="state22"><path d="M149 6 146 21 155 27 147 48 159 55 160 65 150 91 143 95 125 128 111 173 100 166 84 164 75 158 54 162 44 150 36 157 33 152 23 154 12 149 18 128 15 119 20 106 23 87 30 84 38 69 37 63 42 61 53 40 67 49 75 36 85 26 81 20 104 18 118 23 129 21Z"/></clipPath></defs>
+<g clip-path="url(#state22)">
+<path fill="url(#lagoon)" d="M0 0H180V180H0Z"/>
+<path fill="#ffffff" d="M79 94C101 113 99 135 56 177H76C111 130 102 110 84 92Z"/>
+<path fill="#ffffff" d="M97 129Q100 106 129 99Q123 124 97 129Z"/>
+<path fill="#ffffff" d="M97 122Q69 123 52 98Q82 98 97 122Z"/>
+<g transform="rotate(-16 88 78)">
+<path fill="#ffffff" d="M88 96C66 96 53 80 54 58Q69 51 84 65Q95 45 122 57C124 79 108 96 88 96Z"/>
+<path fill="url(#bloom)" d="M88 90C73 84 65 64 70 51C74 44 82 44 88 47C96 43 103 46 106 51C110 66 103 84 88 90Z"/>
+<circle cx="88" cy="68" r="7" fill="#ffe442"/>
+</g></g></svg>
